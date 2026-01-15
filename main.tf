@@ -1,4 +1,4 @@
 module "networking" {
-  source               = "./networking"
-  region             = var.region
+  source = "./networking"
+  environment = var.environment
 }
